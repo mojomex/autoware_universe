@@ -30,17 +30,17 @@
     {"scenario": "issue-13631-70ms", "order": "newest-first", "points": 16384, "corrector": "3D", "use_imu": false, "max_error_mm": 1411.035353, "mean_error_mm": 723.580234, "time_of_max_ms": 51.542969, "float_floor_mm": 0.002074, "mismatch_count": 0}
   ],
   "latency": [
-    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 6.9478, "min_ms": 6.9155, "p90_ms": 6.9584},
-    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 9.4970, "min_ms": 9.4780, "p90_ms": 9.5109},
-    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 8.2199, "min_ms": 8.1992, "p90_ms": 8.2292},
-    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 10.6105, "min_ms": 10.5785, "p90_ms": 10.6258},
-    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 11.0450, "min_ms": 11.0317, "p90_ms": 11.0526},
-    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 17.5898, "min_ms": 17.5695, "p90_ms": 17.6038},
-    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 7.0063, "min_ms": 6.9962, "p90_ms": 7.0119},
-    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 12.1350, "min_ms": 12.0274, "p90_ms": 12.1652},
-    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 8.2858, "min_ms": 8.2684, "p90_ms": 8.2957},
-    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 12.2443, "min_ms": 12.2052, "p90_ms": 12.2716},
-    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 11.5710, "min_ms": 11.5544, "p90_ms": 11.5793},
-    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 19.1488, "min_ms": 19.1035, "p90_ms": 19.1625}
+    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 6.9389, "min_ms": 6.9245, "p90_ms": 6.9491},
+    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 9.5056, "min_ms": 9.4825, "p90_ms": 9.5119},
+    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 8.2226, "min_ms": 8.2061, "p90_ms": 8.2307},
+    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 10.6025, "min_ms": 10.5599, "p90_ms": 10.6208},
+    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 11.0455, "min_ms": 11.0294, "p90_ms": 11.0549},
+    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 17.5889, "min_ms": 17.5642, "p90_ms": 17.6008},
+    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 7.0047, "min_ms": 6.9977, "p90_ms": 7.0107},
+    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 12.1305, "min_ms": 12.0621, "p90_ms": 12.1634},
+    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 8.2852, "min_ms": 8.2755, "p90_ms": 8.2909},
+    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 12.2633, "min_ms": 12.2100, "p90_ms": 12.2789},
+    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 11.5719, "min_ms": 11.5510, "p90_ms": 11.5841},
+    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 19.1430, "min_ms": 19.1003, "p90_ms": 19.1580}
   ]
 }

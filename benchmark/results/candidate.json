@@ -1,5 +1,5 @@
 {
-  "label": "95cf60580f7adb9e84a39ee92469136fa25d69aa",
+  "label": "cc7a3a7bbf87d47e2f0d1b6f1c3f392fea2284b5",
   "latency_runs": 60,
   "accuracy": [
     {"scenario": "twist-steps", "order": "sorted", "points": 10, "corrector": "2D", "use_imu": false, "max_error_mm": 0.001394, "mean_error_mm": 0.000441, "time_of_max_ms": 60.000000, "float_floor_mm": 0.000438, "mismatch_count": 0},
@@ -30,17 +30,17 @@
     {"scenario": "issue-13631-70ms", "order": "newest-first", "points": 16384, "corrector": "3D", "use_imu": false, "max_error_mm": 0.008378, "mean_error_mm": 0.001292, "time_of_max_ms": 32.539063, "float_floor_mm": 0.002074, "mismatch_count": 0}
   ],
   "latency": [
-    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 1.1754, "min_ms": 1.1685, "p90_ms": 1.1864},
-    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 2.0003, "min_ms": 1.9939, "p90_ms": 2.0098},
-    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 2.0938, "min_ms": 2.0557, "p90_ms": 2.0979},
-    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 2.9540, "min_ms": 2.9480, "p90_ms": 2.9585},
-    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 4.5349, "min_ms": 4.5283, "p90_ms": 4.5400},
-    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 5.4609, "min_ms": 5.4342, "p90_ms": 5.4710},
-    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 1.1730, "min_ms": 1.1615, "p90_ms": 1.1827},
-    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 2.0003, "min_ms": 1.9916, "p90_ms": 2.0130},
-    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 2.0935, "min_ms": 2.0538, "p90_ms": 2.0994},
-    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 2.9539, "min_ms": 2.9496, "p90_ms": 2.9587},
-    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 4.5512, "min_ms": 4.5438, "p90_ms": 4.5565},
-    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 5.4765, "min_ms": 5.4595, "p90_ms": 5.4896}
+    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 1.1707, "min_ms": 1.1627, "p90_ms": 1.1763},
+    {"case": "base frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 2.0011, "min_ms": 1.9927, "p90_ms": 2.0127},
+    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 2.0934, "min_ms": 2.0549, "p90_ms": 2.0989},
+    {"case": "lidar frame", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 2.9525, "min_ms": 2.9451, "p90_ms": 2.9569},
+    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "2D", "median_ms": 4.5341, "min_ms": 4.5275, "p90_ms": 4.5397},
+    {"case": "lidar frame, azimuth update", "order": "sorted", "points": 230400, "corrector": "3D", "median_ms": 5.4589, "min_ms": 5.4435, "p90_ms": 5.4732},
+    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 1.1719, "min_ms": 1.1632, "p90_ms": 1.1777},
+    {"case": "base frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 2.0002, "min_ms": 1.9938, "p90_ms": 2.0111},
+    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 2.0933, "min_ms": 2.0559, "p90_ms": 2.1007},
+    {"case": "lidar frame", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 2.9535, "min_ms": 2.9476, "p90_ms": 2.9591},
+    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "2D", "median_ms": 4.5512, "min_ms": 4.5439, "p90_ms": 4.5553},
+    {"case": "lidar frame, azimuth update", "order": "ring-by-ring", "points": 230400, "corrector": "3D", "median_ms": 5.4802, "min_ms": 5.4597, "p90_ms": 5.4891}
   ]
 }

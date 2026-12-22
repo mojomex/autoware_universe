@@ -1,8 +1,8 @@
 # Distortion corrector benchmark results
 
 - baseline: `fa32400a8a89258c641dc95d213773cab7b478c9`
-- candidate: `95cf60580f7adb9e84a39ee92469136fa25d69aa`
-- date: 2026-12-22T03:51:45Z
+- candidate: `cc7a3a7bbf87d47e2f0d1b6f1c3f392fea2284b5`
+- date: 2026-12-22T04:02:16Z
 - cpu: Intel(R) Core(TM) i9-14900K
 - pinned core: 4
 - compiler: c++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
@@ -47,15 +47,15 @@ Distance between each corrected point and the exact correction of `reference.hpp
 
 | Case | Point order | Corrector | Baseline median | Candidate median | Speed-up |
 | --- | --- | --- | ---: | ---: | ---: |
-| base frame | sorted | 2D | 6.95 ms | 1.18 ms | 5.9x |
-| base frame | sorted | 3D | 9.50 ms | 2.00 ms | 4.7x |
+| base frame | sorted | 2D | 6.94 ms | 1.17 ms | 5.9x |
+| base frame | sorted | 3D | 9.51 ms | 2.00 ms | 4.8x |
 | lidar frame | sorted | 2D | 8.22 ms | 2.09 ms | 3.9x |
-| lidar frame | sorted | 3D | 10.61 ms | 2.95 ms | 3.6x |
-| lidar frame, azimuth update | sorted | 2D | 11.04 ms | 4.53 ms | 2.4x |
+| lidar frame | sorted | 3D | 10.60 ms | 2.95 ms | 3.6x |
+| lidar frame, azimuth update | sorted | 2D | 11.05 ms | 4.53 ms | 2.4x |
 | lidar frame, azimuth update | sorted | 3D | 17.59 ms | 5.46 ms | 3.2x |
-| base frame | ring-by-ring | 2D | 7.01 ms | 1.17 ms | 6.0x |
+| base frame | ring-by-ring | 2D | 7.00 ms | 1.17 ms | 6.0x |
 | base frame | ring-by-ring | 3D | 12.13 ms | 2.00 ms | 6.1x |
 | lidar frame | ring-by-ring | 2D | 8.29 ms | 2.09 ms | 4.0x |
-| lidar frame | ring-by-ring | 3D | 12.24 ms | 2.95 ms | 4.1x |
+| lidar frame | ring-by-ring | 3D | 12.26 ms | 2.95 ms | 4.2x |
 | lidar frame, azimuth update | ring-by-ring | 2D | 11.57 ms | 4.55 ms | 2.5x |
-| lidar frame, azimuth update | ring-by-ring | 3D | 19.15 ms | 5.48 ms | 3.5x |
+| lidar frame, azimuth update | ring-by-ring | 3D | 19.14 ms | 5.48 ms | 3.5x |
