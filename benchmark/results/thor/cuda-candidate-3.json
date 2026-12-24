@@ -1,0 +1,14 @@
+{
+  "label": "155c15552277b4cb4b34e45a428e1d5a4a4498fa",
+  "runs": 300,
+  "latency": [
+    {"points": 230400, "imu": true, "type": "2D", "host_us": 9.45, "host_p90_us": 10.64, "stage_us": 56.10, "stage_p90_us": 57.49, "process_us": 1294.46, "process_p90_us": 1306.83},
+    {"points": 230400, "imu": true, "type": "3D", "host_us": 29.89, "host_p90_us": 30.79, "stage_us": 83.05, "stage_p90_us": 84.19, "process_us": 1306.77, "process_p90_us": 1321.67},
+    {"points": 230400, "imu": false, "type": "2D", "host_us": 8.56, "host_p90_us": 9.08, "stage_us": 54.36, "stage_p90_us": 55.58, "process_us": 1303.12, "process_p90_us": 1312.82},
+    {"points": 230400, "imu": false, "type": "3D", "host_us": 31.67, "host_p90_us": 32.44, "stage_us": 85.02, "stage_p90_us": 86.59, "process_us": 1307.71, "process_p90_us": 1319.95},
+    {"points": 36000, "imu": true, "type": "2D", "host_us": 8.97, "host_p90_us": 9.32, "stage_us": 37.88, "stage_p90_us": 38.81, "process_us": 359.48, "process_p90_us": 364.07},
+    {"points": 36000, "imu": true, "type": "3D", "host_us": 29.80, "host_p90_us": 30.55, "stage_us": 60.36, "stage_p90_us": 61.16, "process_us": 359.75, "process_p90_us": 362.20},
+    {"points": 36000, "imu": false, "type": "2D", "host_us": 8.42, "host_p90_us": 8.52, "stage_us": 36.86, "stage_p90_us": 37.11, "process_us": 360.69, "process_p90_us": 363.51},
+    {"points": 36000, "imu": false, "type": "3D", "host_us": 31.64, "host_p90_us": 32.39, "stage_us": 62.34, "stage_p90_us": 63.13, "process_us": 359.20, "process_p90_us": 362.51}
+  ]
+}

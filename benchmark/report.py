@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
-"""Turn the two result files of run.sh into Markdown tables."""
+"""Turn the result files of run.sh into Markdown tables."""
 
 import json
 from pathlib import Path
+from statistics import median
 import sys
 
 
-def load(results_dir, variant):
-    return json.loads((Path(results_dir) / f"{variant}.json").read_text())
+def load(results_dir, benchmark, variant):
+    """Merge the rounds of one version: each latency is the median over the rounds."""
+    paths = sorted(Path(results_dir).glob(f"{benchmark}-{variant}-*.json"))
+    rounds = [json.loads(path.read_text()) for path in paths]
+    if not rounds:
+        return None
+    merged = rounds[0]
+    for i, row in enumerate(merged["latency"]):
+        for key in row:
+            if key.endswith(("_ms", "_us")):
+                row[key] = median(r["latency"][i][key] for r in rounds)
+    return merged
 
 
 def index(rows, *keys):
@@ -65,10 +76,31 @@ def latency_tables(baseline, candidate):
     return lines
 
 
+def cuda_tables(baseline, candidate):
+    keys = ("points", "imu", "type")
+    base = index(baseline["latency"], *keys)
+
+    def change(before, after):
+        return f"{before:.1f} → {after:.1f} µs ({100 * (after / before - 1):+.0f} %)"
+
+    lines = [
+        "| Points | IMU | Type | Host setup | Undistortion stage | `process()` |",
+        "| ---: | --- | --- | ---: | ---: | ---: |",
+    ]
+    for row in candidate["latency"]:
+        before = base[tuple(row[key] for key in keys)]
+        cells = [change(before[key], row[key]) for key in ("host_us", "stage_us", "process_us")]
+        lines.append(
+            f"| {row['points']:,} | {'yes' if row['imu'] else 'no'} | {row['type']} "
+            f"| {' | '.join(cells)} |"
+        )
+    return lines
+
+
 def main():
     results_dir = sys.argv[1]
-    baseline = load(results_dir, "baseline")
-    candidate = load(results_dir, "candidate")
+    baseline = load(results_dir, "cpu", "baseline")
+    candidate = load(results_dir, "cpu", "candidate")
     environment = (Path(results_dir) / "environment.txt").read_text().strip().splitlines()
 
     print("# Distortion corrector benchmark results\n")
@@ -87,12 +119,24 @@ def main():
 
     if candidate["latency"]:
         points = candidate["latency"][0]["points"]
-        print("\n## Latency\n")
+        print("\n## CPU latency\n")
         print(
             f"`undistort_pointcloud()` for {points:,} points, median of "
-            f"{candidate['latency_runs']} runs on one pinned core.\n"
+            f"{candidate['latency_runs']} runs on one pinned core, then median over the rounds.\n"
         )
         print("\n".join(latency_tables(baseline, candidate)))
+
+    cuda_baseline = load(results_dir, "cuda", "baseline")
+    cuda_candidate = load(results_dir, "cuda", "candidate")
+    if cuda_candidate:
+        print("\n## CUDA latency\n")
+        print(
+            f"Baseline → candidate, median of {cuda_candidate['runs']} runs, then median over the "
+            "rounds. The undistortion stage is the host setup plus the kernel, measured on its "
+            "own. `process()` is the whole preprocessor, with a crop box and the ring outlier "
+            "filter.\n"
+        )
+        print("\n".join(cuda_tables(cuda_baseline, cuda_candidate)))
 
 
 if __name__ == "__main__":

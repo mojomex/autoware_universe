@@ -1,0 +1,7 @@
+date: 2026-12-24T06:26:57Z
+machine: Intel Core i9-14900K, NVIDIA RTX PRO 6000 Blackwell (workstation, clocks not fixed)
+pinned core: 4
+rounds: 3
+compiler: c++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+CUDA compiler: Cuda compilation tools, release 12.8, V12.8.93
+kernel: 6.5.0-41-generic

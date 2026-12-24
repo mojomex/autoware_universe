@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(distortion_corrector_benchmark CXX)
+project(distortion_corrector_benchmark C CXX)  # C: some dependencies look for MPI
 
 # The checkout of autoware_universe whose distortion corrector is measured. Its sources are
 # compiled into the benchmark, so that nothing but the corrector differs between two builds.

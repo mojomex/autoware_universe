@@ -1,0 +1,7 @@
+date: 2026-12-24T06:20:55Z
+machine: NVIDIA DRIVE AGX Thor devkit, CPU and GPU clocks fixed at their maximum
+pinned core: 4
+rounds: 3
+compiler: c++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+CUDA compiler: Cuda compilation tools, release 13.0, V13.0.88
+kernel: 6.1.132-rt49-rt-tegra
